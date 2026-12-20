@@ -2775,4 +2775,4 @@ API | Description | Auth | HTTPS | CORS |
 <br>
 
 ## License
-[MIT](LICENSE) (c) 2022 public-apis
+[MITNC-1.0](LICENSE) (c) 2026 public-apis
